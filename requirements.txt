@@ -1,0 +1,4 @@
+coqui-tts[cpu,codec]>=0.29,<0.30
+flask>=3.0
+waitress>=3.0
+pyodbc>=5.0
